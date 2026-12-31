@@ -4,3 +4,5 @@
 we have span elment and we need to call for alert and innerHTML only take html so we need to give it html 
 so <span id="searchMessage"><img ser=0 onerror="alert(1)"></img></span> 
 so we need to do error and attribute onerror give us alert(1) wich is java secript code
+
+    <img src=0 onerror="alert(1)">
