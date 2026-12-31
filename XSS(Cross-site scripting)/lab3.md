@@ -6,6 +6,6 @@
     ">hack<script>alert(1)</script>
 
 first will see is our query is in img tag and we need to make it outside to excute to payload 
-and we need to close by "> and put what in input for serch Between tag and pyaload just text and put payload 
+and we need to close by "> and put text Between tag and pyaload just text and put payload 
  
     <script>alert(1)</script>
